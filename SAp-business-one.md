@@ -4,7 +4,7 @@
  
 SAP Business One, developed by SAP, has been built from the ground up for small to medium sized businesses that have outgrown their accounting-only or legacy systems and are looking for a single, integrated solution to manage their entire business
  > [SAP business one training](https://mindmajix.com/sap-business-one-training)
- This specific ERP solution provides executives and managers with instant access to critical business information so they can confidently make informed business decisions, and offers more than just accounting
+
  
 SAP Business One is a comprehensive solution that covers virtually all aspects of your business including finance, logistics/operations and customer relationship management.
  
